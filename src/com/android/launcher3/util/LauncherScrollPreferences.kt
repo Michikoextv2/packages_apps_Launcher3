@@ -31,7 +31,7 @@ object LauncherScrollPreferences {
                 current = SpringScrollPhysics(
                     true,
                     prefs.get(LauncherPrefs.OVERSCROLL_STIFFNESS).coerceIn(50, 1000).toFloat(),
-                    prefs.get(LauncherPrefs.OVERSCROLL_DAMPING_RATIO).coerceIn(10, 100) / 100f,
+                    prefs.get(LauncherPrefs.OVERSCROLL_DAMPING_RATIO).coerceIn(10, 1000) / 1000f,
                     prefs.get(LauncherPrefs.OVERSCROLL_MAX_STRETCH).coerceIn(5, 40) / 100f,
                     prefs.get(LauncherPrefs.OVERSCROLL_VELOCITY_SCALE).coerceIn(10, 200) / 100f,
                 )

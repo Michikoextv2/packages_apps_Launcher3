@@ -25,7 +25,7 @@
         android:summary="@string/overscroll_stiffness_summary"
         android:persistent="true"
         android:max="1000"
-        android:defaultValue="200"
+        android:defaultValue="1000"
         settings:min="50"
         settings:units=""
         launcher:iconSpaceReserved="false" />
@@ -35,8 +35,8 @@
         android:title="@string/overscroll_damping_title"
         android:summary="@string/overscroll_damping_summary"
         android:persistent="true"
-        android:max="100"
-        android:defaultValue="50"
+        android:max="1000"
+        android:defaultValue="1000"
         settings:min="10"
         settings:units="%"
         launcher:iconSpaceReserved="false" />
